@@ -1,0 +1,16 @@
+# Donnees generees (regenerables avec producer.py)
+data/trips_history.jsonl
+*.jsonl
+
+# Cache Ivy / JARs telecharges
+ivy-cache/
+jars/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python / systeme
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
